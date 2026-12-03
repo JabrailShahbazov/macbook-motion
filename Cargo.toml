@@ -1,0 +1,19 @@
+[package]
+name = "macbook-motion"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Read the Apple Silicon MacBook accelerometer and gyroscope from a normal user process: no root, no entitlement, no permission prompt."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JabrailShahbazov/macbook-motion"
+homepage = "https://chilldesk.app"
+documentation = "https://docs.rs/macbook-motion"
+readme = "README.md"
+keywords = ["macos", "accelerometer", "gyroscope", "iokit", "sensor"]
+categories = ["hardware-support", "os::macos-apis"]
+authors = ["ChillDesk Team"]
+
+[package.metadata.docs.rs]
+targets = ["aarch64-apple-darwin"]
+
+[dependencies]
